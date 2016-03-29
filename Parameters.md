@@ -1,0 +1,1 @@
+Break down parameters and how the translate between chef and cloudformation
