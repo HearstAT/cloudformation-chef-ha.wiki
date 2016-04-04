@@ -25,9 +25,9 @@ This can take about 40-50mins to build out completely.
 ## Remove analytics
 If you don't want analytics to build with this? Then just remove the following lines from chef_stack_prime.json
 
-https://github.com/HearstAT/cloudformation-chef-ha/blob/master/chef_stack_prime.json#L610-L613
-https://github.com/HearstAT/cloudformation-chef-ha/blob/master/chef_stack_prime.json#L744-L747
-https://github.com/HearstAT/cloudformation-chef-ha/blob/master/chef_stack_prime.json#L752-L841
+* https://github.com/HearstAT/cloudformation-chef-ha/blob/master/chef_stack_prime.json#L610-L613
+* https://github.com/HearstAT/cloudformation-chef-ha/blob/master/chef_stack_prime.json#L744-L747
+* https://github.com/HearstAT/cloudformation-chef-ha/blob/master/chef_stack_prime.json#L752-L841
 
 You can remove the analytics specific parameters up top as well, but they shouldn't cause any issues once the references have all been stripped away.
 
