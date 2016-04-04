@@ -113,5 +113,5 @@ The userdata script is utilized by every instance, just some minor differences a
 6. Configure local hosts file with analytics info; [analytics_hosts.erb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/analytics_hosts.erb)
 7. Setup analytics config; [opscode-analytics.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/opscode-analytics.rb)
 8. Pulls analytics bundle from S3 and extracts it
-9. Sets up ability to do blue/green deployments via creating another nginx server to support `analytics-a` or `analytics-b` subdomains; [stage-analytics.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/stage-analytics.rb)
+9. Sets up ability to do blue/green deployments via creating another nginx server to support `analytics-a` or `analytics-b` subdomains; [stage-analytics.conf](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/stage-analytics.conf.erb)
 10. Reconfigures analytics and restarts
