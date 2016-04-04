@@ -7,7 +7,7 @@ This is a quick reference section to identify which CF parameters tie directly t
 Cloudformation Param            | Cookbook Attribute                                    | Cookbook File
 ------------------------------- | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ChefSubdomain + HostedZone      | default['cf_ha_chef']['api_fqdn']                     | [chef-server.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/chef_server.erb)
-AnalyticsSubdomain + HostedZone | default['cf_ha_chef']['analytics']['stage_subdomain'] |[opscode-analytics.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/opscode-analytics.erb)
+AnalyticsSubdomain + HostedZone | default['cf_ha_chef']['analytics']['stage_subdomain'] | [opscode-analytics.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/opscode-analytics.erb)
 HostedZone                      | default['cf_ha_chef']['domain']                       | [chef-server.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/chef_server.erb), [opscode-analytics.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/opscode-analytics.erb)
 BackendVIP                      | default['cf_ha_chef']['backend_vip']['ip_address']    | [chef-server.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/chef_server.erb)
 CitadelBucket                   | default['citadel']['bucket']                          | [sumologic.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/recipes/sumologic.rb), [newrelic.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/recipes/newrelic.rb), [mail.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/recipes/mail.rb)
@@ -18,7 +18,7 @@ SupportEmail                    | default['cf_ha_chef']['manage']['supportemail'
 MailHost                        | default['cf_ha_chef']['mail']['relayhost']            | [main.cf](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/main.cf.erb)
 MailPort                        | default['cf_ha_chef']['mail']['relayport']            | [main.cf](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/main.cf.erb)
 LicenseCount                    | default['cf_ha_chef']['licensecount']                 | [chef-server.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/chef_server.erb)
-EBSMountPath                    | default['cf_ha_chef']['ebs_device']                   |
+EBSMountPath                    | default['cf_ha_chef']['ebs_device']                   | [chef-server.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/chef_server.erb), [ebs_volume.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/recipes/ebs_volume.rb)
 
 ## Cloudformation Build Parameters
 
