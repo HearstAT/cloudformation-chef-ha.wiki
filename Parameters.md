@@ -23,7 +23,8 @@ EBSMountPath                    | default['cf_ha_chef']['ebs_device']           
 ## Cloudformation Build Parameters
 
 Cloudformation Param | Cookbook Attribute                                      | Cookbook File
--------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------
+-------------------- | ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+BackendEBSID         | default['cf_ha_chef']['ebs_volume_id']                  | [chef-server.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/chef_server.erb), [ebs_volume.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/recipes/ebs_volume.rb)
 BackupBucket         | default['cf_ha_chef']['s3']['backup_bucket']            | [primary.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/recipes/primary.rb)
 AccessKey            | default['cf_ha_chef']['aws_access_key_id']              | [chef-server.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/chef_server.erb)
 SecretKey            | default['cf_ha_chef']['aws_secret_access_key']          | [chef-server.rb](https://github.com/HearstAT/cf_ha_chef/blob/master/templates/default/chef_server.erb)
