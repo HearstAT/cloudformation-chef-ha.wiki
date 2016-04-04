@@ -32,7 +32,7 @@ We are using citadel to pull our sensitive info into chef at build time, this re
 ### Citadel/Secrets Config
 You'll need to configure some S3 items before hand.
 
-1. A Bucket to be passed into the Params listed above.
+1. A Bucket to be passed into the Params listed above. (see [aws documentation](http://docs.aws.amazon.com/AmazonS3/latest/gsg/CreatingABucket.html) if needed)
 2. Create the following folders
   - `newrelic` folder with (optional, will just fail to start)
   - `sumologic` folder with (optional, will just fail to start)
