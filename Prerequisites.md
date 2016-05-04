@@ -26,10 +26,31 @@ This template creates a load balancer and in order to utilize 443/SSL you are re
 * You will need the [aws cli](https://aws.amazon.com/cli/) tools to get the arn required for the template to utilize the SSL cert.
   * Run the following command to get your arn info `aws iam get-server-certificate --server-certificate-name`
 
-## S3 Bucket for Citadel
-We are using citadel to pull our sensitive info into chef at build time, this requires a bit of pre-work to be accomplished.
+## External Secrets
+Items that needs to be gathered beforehand
 
-### Citadel/Secrets Config
+### New Relic (optional)
+* License Key
+
+### Sumologic (optional)
+* Access ID
+* Access Key
+* Password
+
+### Certs
+* Public and Private Cert
+    * Full chain cert may be required to avoid setting `ssl_verify_mode :verify_none` in the client.rb
+
+### Mail (optional)
+Mail account that is support via postfix, tested with mailgun
+* Mail Server
+* Mail Credentials (in username:password format)
+
+## S3 Bucket for Citadel (only applies to <1.2 release)
+~~We are using citadel to pull our sensitive info into chef at build time, this requires a bit of pre-work to be accomplished.~~
+**NOTE**: As of version 1.2: Citadel is now done via CFN, a bucket is created then seeded with protected parameters.
+
+### Citadel/Secrets Config (only applies to <1.2 release)
 You'll need to configure some S3 items before hand.
 
 1. A Bucket to be passed into the Params listed above. (see [aws documentation](http://docs.aws.amazon.com/AmazonS3/latest/gsg/CreatingABucket.html) if needed)
